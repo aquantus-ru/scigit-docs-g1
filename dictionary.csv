@@ -1,0 +1,33 @@
+Term,Definition
+Add,To add a file to the staging area.
+Branch,"An independent line of development. A pointer to a commit."
+Bitbucket,"A web-based hosting service for Git repositories, owned by Atlassian."
+Checkout,To switch between branches or restore working tree files.
+Clone,To create a copy of an existing remote repository on your local machine.
+Commit,"A snapshot of the project's state. It records changes to the repository."
+Conflict,"When two branches have changed the same part of the same file, and Git cannot merge them automatically."
+Fast-forward,A merge type where the pointer is simply moved forward because there is no divergent history.
+Fetch,To download objects and refs from another repository.
+Fork,A personal copy of another user's repository that lives on your account.
+Git,A distributed version control system.
+GitHub,A cloud-based hosting service for Git repositories.
+GitLab,A web-based DevOps lifecycle tool that provides a Git-repository manager.
+HEAD,A reference to the current commit your repository is looking at.
+Init,To create an empty Git repository or reinitialize an existing one.
+Index,Another name for the Staging Area.
+Log,To show the commit logs.
+Main (Master),The default branch name in Git.
+Merge,To join two or more development histories together.
+Origin,The default upstream repository alias.
+Pull,To fetch from and integrate with another repository or a local branch.
+Pull Request (PR),A method of submitting contributions to a project.
+Push,To update remote refs along with associated objects.
+Remote,A version of your project that is hosted on the internet or network.
+Repository (Repo),A database containing all the files and history of a project.
+Reset,To reset your current HEAD to a specified state.
+Revert,To create a new commit that undoes changes from a previous commit.
+Staging Area,An intermediate area where changes are stored before being committed.
+Status,To show the working tree status.
+Upstream,The original repository from which a fork was created.
+Version Control System (VCS),A tool that manages changes to source code.
+Working Directory,The directory where your actual files reside and where you work.
