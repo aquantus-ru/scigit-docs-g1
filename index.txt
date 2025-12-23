@@ -1,0 +1,6 @@
+Index
+
+Chapter 1 — Core Concepts & Architecture (chapter-01.txt)
+Chapter 2 — The Local Workflow (chapter-02.txt)
+Chapter 3 — Branching & Merging (chapter-03.txt)
+Chapter 4 — Remote Repositories & GitHub (chapter-04.txt)
